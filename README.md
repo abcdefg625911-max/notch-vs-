@@ -1,6 +1,8 @@
 # Notch VS 古振兴
 
-一个由 AI 辅助制作的 **Minecraft Java Edition / Fabric** 娱乐向恶搞模组。
+一个关于 **Notch** 与 **古振兴** 的 Minecraft Java Edition 娱乐向恶搞模组，由 AI 辅助制作。
+
+目前提供 **Minecraft 1.20.1 Forge、1.21.1 Fabric 和 26.2 Fabric** 的独立版本。不同版本分别构建，请按 Minecraft 版本和加载器选择对应的 JAR，不要混用。
 
 在游戏中召唤 **Notch** 与 **古振兴**：他们会闲逛，当两种角色靠近到一定距离时，就会开始对唱。还加入了音乐唱片与生存模式交易内容。
 
@@ -8,33 +10,30 @@
 
 ## 版本与运行要求
 
-| 项目 | 要求 |
-| --- | --- |
-| 模组版本 | **1.17.6** |
-| Minecraft Java Edition | **26.2** |
-| 模组加载器 | Fabric Loader **0.19.5 或更高** |
-| Fabric API | **0.160.0 或更高**、适配 Minecraft 26.2 |
-| Java | **25 或更高** |
+| Minecraft Java 版本 | 加载器 | 对应模组文件 |
+| --- | --- | --- |
+| **1.20.1** | Forge | `Notch-VS-Gu-Forge-1.20.1.jar` |
+| **1.21.1** | Fabric | `Notch-VS-Gu-Fabric-1.21.1.jar` |
+| **26.2** | Fabric | `Notch-VS-Gu-v1.17.6.jar` |
 
-**注意：本模组针对 Minecraft 26.2 制作，请勿直接安装到其他游戏版本。**
+请安装与目标 Minecraft 版本匹配的 Forge 或 Fabric。**26.2 Fabric 版**还需要 Fabric Loader **0.19.5 或更高**、Fabric API **0.160.0 或更高**（适配 Minecraft 26.2）以及 Java **25 或更高**。其他版本如有额外依赖，以对应 Release 的说明为准。
 
 ## 下载
 
 下载入口：[Releases（版本发布页面）](https://github.com/abcdefg625911-max/notch-vs-/releases)。
 
-**正式 JAR 仍待添加到 Releases 附件**。发布后请在相应版本的 **Assets** 下下载 `Notch-VS-Gu-v1.17.6.jar`，不要下载 GitHub 自动生成的 `Source code.zip` 或 `Source code.tar.gz`，那些不是能直接安装的模组。
+每个版本会单独发布。下载时核对 Release 标题和文件名，选择与你的 Minecraft 版本、加载器完全匹配的 JAR。不要下载 GitHub 自动生成的 `Source code.zip` 或 `Source code.tar.gz`，它们不是可直接安装的模组文件。
 
-Fabric API 需要另外下载，可从 [Modrinth 的 Fabric API 页面](https://modrinth.com/mod/fabric-api) 获取适配 26.2 的版本。
+26.2 Fabric 版的 Fabric API 需要另外下载，可从 [Modrinth 的 Fabric API 页面](https://modrinth.com/mod/fabric-api) 获取适配 26.2 的版本。
 
 ## 安装方法
 
-1. 安装 **Minecraft Java 26.2** 以及对应的 [Fabric Loader](https://fabricmc.net/use/installer/)。
-2. 确保运行环境满足 Java 25 要求。
-3. 下载适配该游戏版本的 **Fabric API**。
-4. 将 **Fabric API JAR** 和 **Notch VS 古振兴 JAR** 放入游戏实例的 `mods` 文件夹。
-5. 移除旧版同名模组，避免重复安装；然后通过 Fabric 启动游戏。
+1. 按上表选择 Minecraft 版本和对应的 Forge 或 Fabric 加载器。
+2. 下载对应 Release 的模组 JAR，并按该版本说明安装所需依赖。
+3. 将模组 JAR 和所需依赖放入该游戏实例的 `mods` 文件夹。
+4. 移除同一游戏实例里重复或不匹配的 Notch VS 古振兴版本，再用对应加载器启动游戏。
 
-如果玩联机，服务器和客户端都需要安装相应版本的模组和依赖。
+如果玩联机，服务器和客户端都需要安装相匹配的模组版本和依赖。
 
 ## 怎么玩？
 
@@ -58,10 +57,10 @@ Fabric API 需要另外下载，可从 [Modrinth 的 Fabric API 页面](https://
 
 - 这是个人娱乐项目，部分内容由 AI 辅助制作。
 - 本仓库当前主要用于**发布和提供安装说明**，不提供完整开发工程源码。
-- 遇到问题可通过 GitHub **Issues** 反馈，请注明 Minecraft、Fabric Loader、Fabric API 和模组版本。
+- 遇到问题可通过 GitHub **Issues** 反馈，请注明 Minecraft、加载器、依赖和模组版本。
 - 有关第三方模型、贴图、音频与素材来源的注意事项，参见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - 请勿因为本仓库公开，就假设其中所有素材都属于可自由转载、改编或商用的内容。
 
 ## 发布校验
 
-下载正式模组后，可以用 [RELEASE_NOTES_v1.17.6.md](RELEASE_NOTES_v1.17.6.md) 中的 SHA-256 校验值核对文件完整性。上传前仍建议在目标 Minecraft 客户端实测。
+下载 26.2 Fabric 版后，可以用 [RELEASE_NOTES_v1.17.6.md](RELEASE_NOTES_v1.17.6.md) 中的 SHA-256 校验值核对文件完整性。上传前仍建议在目标 Minecraft 客户端实测。
