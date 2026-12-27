@@ -1,0 +1,3 @@
+0cd00d35f56fcf2481352dd94b8972569e12a0308f1aac0c517b75c7fae6ec5f  Notch-VS-Gu-Forge-1.20.1.jar
+151af98f138eb41d0e204cf5b8df21d8557c3b943b5e6263fa427f00ae78034e  Notch-VS-Gu-Fabric-1.21.1.jar
+665a775c22efd500b6657a5f0f1d107fe9d42d8fe374ccbdbb128270cc6e6a52  Notch-VS-Gu.jar

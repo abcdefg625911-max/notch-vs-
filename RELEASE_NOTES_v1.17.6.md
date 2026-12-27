@@ -17,9 +17,9 @@
 
 ## 安装文件
 
-发布附件应为 **`Notch-VS-Gu-v1.17.6.jar`**（15,533,752 字节）。
+[下载 `Notch-VS-Gu.jar`](https://github.com/abcdefg625911-max/notch-vs-/releases/download/26.2fabric/Notch-VS-Gu.jar)（15,533,752 字节）。
 
-不要将开发压缩包、Fabric API、原始模型或演示视频作为玩家必装附件。
+请另行安装适用于 26.2 的 [Fabric API](https://modrinth.com/mod/fabric-api/versions)，并将两个 JAR 放入同一实例的 `mods` 文件夹。
 
 ## SHA-256
 
@@ -27,6 +27,6 @@
 665a775c22efd500b6657a5f0f1d107fe9d42d8fe374ccbdbb128270cc6e6a52
 ```
 
-此校验值根据待发布 ZIP 包中 `mods/Notch-VS-Gu.jar` 的原始字节生成；仅在附件内容一致时适用。
+该校验值与 [26.2 发布页](https://github.com/abcdefg625911-max/notch-vs-/releases/tag/26.2fabric) 上的 JAR 一致。
 
 **注意：** ZIP/JAR 结构校验通过，但不等于已在完整 Minecraft 图形客户端完成实机验证。公开传播前还需要检查包含的音频及其他第三方素材的授权情况，详情见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
