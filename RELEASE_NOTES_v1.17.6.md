@@ -29,4 +29,8 @@
 
 该校验值与 [26.2 发布页](https://github.com/abcdefg625911-max/notch-vs-/releases/tag/26.2fabric) 上的 JAR 一致。
 
-**注意：** ZIP/JAR 结构校验通过，但不等于已在完整 Minecraft 图形客户端完成实机验证。公开传播前还需要检查包含的音频及其他第三方素材的授权情况，详情见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+## 实机检查范围
+
+使用本页发布的 JAR、Fabric Loader 0.19.5 和 Fabric API 0.161.0+26.2，在独立单人世界中验证了两名角色的召唤、靠近后开始对唱、分开后停止、重新靠近后恢复，以及通过 `/notchvsgu trade` 打开交易界面。首页展示的是同一模组版本的游戏画面。
+
+这次检查未覆盖多人服务器、完整的两步物品交换或其他两个游戏版本。发布或转载涉及第三方素材的内容前，请查看[素材说明](THIRD_PARTY_NOTICES.md)并核实授权。
